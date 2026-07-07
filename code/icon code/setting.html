@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Orders & Account Settings - Furniro</title>
+    <link rel="stylesheet" href="setting.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ===== ACCOUNT SETTINGS SECTION ===== -->
+    <section class="account-section">
+      <div class="section-header">
+        <div class="header-left">
+          <nav class="breadcrumb">
+            <a href="../../index.html">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="./admin.html" class="pointer">My Account</a>
+            <i class="fas fa-chevron-right"></i>
+            <span class="active">Account Settings</span>
+          </nav>
+          <h1>Account Settings</h1>
+          <p class="subtitle">Manage your account information and security.</p>
+        </div>
+      </div>
+
+      <div class="settings-grid">
+        <!-- Left: Personal Information -->
+        <div class="settings-card settings-large">
+          <div class="settings-card-header">
+            <div class="settings-icon">
+              <i class="far fa-user"></i>
+            </div>
+            <h3>Personal Information</h3>
+          </div>
+          <form class="settings-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" value="John" class="form-input" />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" value="Doe" class="form-input" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email Address</label>
+                <input
+                  type="email"
+                  value="john.doe@example.com"
+                  class="form-input"
+                />
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" value="+92 300 1234567" class="form-input" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Date of Birth</label>
+                <div class="input-with-icon">
+                  <input
+                    type="text"
+                    value="15 / 08 / 1990"
+                    class="form-input"
+                  />
+                  <i class="far fa-calendar"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Gender</label>
+                <div class="select-wrapper">
+                  <select class="form-input">
+                    <option selected>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                  <i class="fas fa-chevron-down"></i>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="btn-save">Save Changes</button>
+          </form>
+        </div>
+
+        <!-- Right Column -->
+        <div class="settings-right">
+          <!-- Change Password -->
+          <div class="settings-card">
+            <div class="settings-card-header">
+              <div class="settings-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h3>Change Password</h3>
+            </div>
+            <form class="settings-form">
+              <div class="form-group">
+                <label>Current Password</label>
+                <div class="input-with-icon">
+                  <input
+                    type="password"
+                    placeholder="Enter current password"
+                    class="form-input"
+                  />
+                  <i class="far fa-eye-slash"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>New Password</label>
+                <div class="input-with-icon">
+                  <input
+                    type="password"
+                    placeholder="Enter new password"
+                    class="form-input"
+                  />
+                  <i class="far fa-eye-slash"></i>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Confirm New Password</label>
+                <div class="input-with-icon">
+                  <input
+                    type="password"
+                    placeholder="Confirm new password"
+                    class="form-input"
+                  />
+                  <i class="far fa-eye-slash"></i>
+                </div>
+              </div>
+              <button type="submit" class="btn-save">Update Password</button>
+            </form>
+          </div>
+
+          <!-- Account Security -->
+          <div class="settings-card">
+            <div class="settings-card-header">
+              <div class="settings-icon">
+                <i class="fas fa-shield-alt"></i>
+              </div>
+              <h3>Account Security</h3>
+            </div>
+            <p class="settings-desc">
+              Manage your account security and connected devices.
+            </p>
+            <button class="btn-outline">
+              Manage Devices <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Far Right Column -->
+        <div class="settings-far-right">
+          <!-- Email Preferences -->
+          <div class="settings-card">
+            <div class="settings-card-header">
+              <div class="settings-icon">
+                <i class="far fa-envelope"></i>
+              </div>
+              <h3>Email Preferences</h3>
+            </div>
+            <p class="settings-desc">
+              Choose what types of emails you want to receive.
+            </p>
+            <div class="checkbox-list">
+              <label class="checkbox-item">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+                <span class="checkbox-label">Order updates</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+                <span class="checkbox-label">Promotions and offers</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+                <span class="checkbox-label">New arrivals and inspiration</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" />
+                <span class="checkmark"></span>
+                <span class="checkbox-label">Newsletter</span>
+              </label>
+            </div>
+            <button class="btn-save">Save Preferences</button>
+          </div>
+
+          <!-- Delete Account -->
+          <div class="settings-card settings-danger">
+            <div class="settings-card-header">
+              <div class="settings-icon icon-danger">
+                <i class="far fa-trash-alt"></i>
+              </div>
+              <h3>Delete Account</h3>
+            </div>
+            <p class="settings-desc">
+              Permanently delete your account and all of your data.
+            </p>
+            <button id="btn-delete" class="btn-delete">Delete Account</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        document.getElementById("btn-delete").addEventListener("click", () => {
+          localStorage.removeItem("email");
+          localStorage.removeItem("password");
+          localStorage.removeItem("isLoggedIn");
+          window.location.replace("./login.html");
+        });
+      });
+    </script>
+    <script src="../dark-mode.js"></script>
+  </body>
+</html>

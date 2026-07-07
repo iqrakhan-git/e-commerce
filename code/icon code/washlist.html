@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Wishlist - Furniro</title>
+    <link rel="stylesheet" href="../global.css" />
+    <link rel="stylesheet" href="./washlist.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header
+      class="spacebetween aling-center"
+      style="
+        padding: 40px;
+        position: sticky;
+        top: 0px;
+        right: 0px;
+        left: 0px;
+        background-color: var(--white);
+        z-index: 100;
+      "
+    >
+      <h2>Your Wishlist (2)</h2>
+      <div class="p-10" style="border: 1px solid gray">
+        <a href="./admin.html"
+          ><i class="fa-solid fa-arrow-left"></i>
+          <span> Continue Shopping</span></a
+        >
+      </div>
+    </header>
+    <!-- ===== BREADCRUMB ===== -->
+    <div class="breadcrumb">
+      <span>Home</span>
+      <i class="fas fa-chevron-right"></i>
+      <span class="active">Wishlist</span>
+    </div>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="wishlist-container">
+      <!-- Left: Wishlist Items -->
+      <div class="wishlist-items">
+        <div class="items-header">
+          <h2>3 Items</h2>
+          <div class="sort-by">
+            <span>Sort by:</span>
+            <select>
+              <option>Recently Added</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Item 1 -->
+        <div class="wishlist-item">
+          <div class="item-image">
+            <span class="badge">-30%</span>
+            <img
+              src="https://images.unsplash.com/photo-1503602642458-232111445657?w=300&h=300&fit=crop"
+              alt="Stylish cafe chair"
+            />
+          </div>
+          <div class="item-details">
+            <div class="item-top">
+              <div class="item-info">
+                <span class="brand">Syltherine</span>
+                <h3>Stylish cafe chair</h3>
+                <div class="rating">
+                  <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="rating-text">4.8 (126)</span>
+                </div>
+                <div class="price">
+                  <span class="current-price">Rp 2.500.000</span>
+                  <span class="original-price">Rp 3.500.000</span>
+                </div>
+                <span class="stock in-stock"
+                  ><i class="fas fa-circle"></i> In Stock</span
+                >
+              </div>
+              <div class="item-actions">
+                <button class="icon-btn heart-btn active">
+                  <i class="fas fa-heart"></i>
+                </button>
+                <button class="icon-btn trash-btn">
+                  <i class="fas fa-trash-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="item-bottom">
+              <div class="quantity">
+                <button class="qty-btn">-</button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="add-to-cart-btn">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="wishlist-item">
+          <div class="item-image">
+            <span class="badge">-50%</span>
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea11b?w=300&h=300&fit=crop"
+              alt="Luxury big sofa"
+            />
+          </div>
+          <div class="item-details">
+            <div class="item-top">
+              <div class="item-info">
+                <span class="brand">Lolito</span>
+                <h3>Luxury big sofa</h3>
+                <div class="rating">
+                  <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="rating-text">4.9 (98)</span>
+                </div>
+                <div class="price">
+                  <span class="current-price">Rp 7.000.000</span>
+                  <span class="original-price">Rp 14.000.000</span>
+                </div>
+                <span class="stock in-stock"
+                  ><i class="fas fa-circle"></i> In Stock</span
+                >
+              </div>
+              <div class="item-actions">
+                <button class="icon-btn heart-btn active">
+                  <i class="fas fa-heart"></i>
+                </button>
+                <button class="icon-btn trash-btn">
+                  <i class="fas fa-trash-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="item-bottom">
+              <div class="quantity">
+                <button class="qty-btn">-</button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="add-to-cart-btn">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="wishlist-item">
+          <div class="item-image">
+            <span class="badge new-badge">New</span>
+            <img
+              src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=300&h=300&fit=crop"
+              alt="Outdoor bar table and stool"
+            />
+          </div>
+          <div class="item-details">
+            <div class="item-top">
+              <div class="item-info">
+                <span class="brand">Respira</span>
+                <h3>Outdoor bar table and stool</h3>
+                <div class="rating">
+                  <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                  </div>
+                  <span class="rating-text">4.7 (64)</span>
+                </div>
+                <div class="price">
+                  <span class="current-price">Rp 500.000</span>
+                </div>
+                <span class="stock in-stock"
+                  ><i class="fas fa-circle"></i> In Stock</span
+                >
+              </div>
+              <div class="item-actions">
+                <button class="icon-btn heart-btn active">
+                  <i class="fas fa-heart"></i>
+                </button>
+                <button class="icon-btn trash-btn">
+                  <i class="fas fa-trash-alt"></i>
+                </button>
+              </div>
+            </div>
+            <div class="item-bottom">
+              <div class="quantity">
+                <button class="qty-btn">-</button>
+                <span class="qty-value">1</span>
+                <button class="qty-btn">+</button>
+              </div>
+              <button class="add-to-cart-btn">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Wishlist Summary -->
+      <aside class="wishlist-summary">
+        <h3>Wishlist Summary</h3>
+
+        <div class="summary-item">
+          <div class="summary-icon">
+            <i class="fas fa-tag"></i>
+          </div>
+          <div class="summary-text">
+            <span class="label">Total Saved</span>
+            <span class="value">Rp 7.500.000</span>
+          </div>
+        </div>
+
+        <div class="summary-item">
+          <div class="summary-icon">
+            <i class="fas fa-shopping-bag"></i>
+          </div>
+          <div class="summary-text">
+            <span class="label">Total Items</span>
+            <span class="value">3</span>
+          </div>
+        </div>
+
+        <button class="move-all-btn">
+          <i class="fas fa-shopping-cart"></i> Move All to Cart
+        </button>
+
+        <button class="continue-btn">
+          <i class="fas fa-arrow-left"></i> Continue Shopping
+        </button>
+
+        <div class="note">
+          <i class="far fa-heart"></i>
+          <p>Prices and availability are subject to change.</p>
+        </div>
+      </aside>
+    </main>
+
+    <!-- ===== YOU MAY ALSO LIKE ===== -->
+    <section class="you-may-like">
+      <div class="section-header">
+        <h2>You May Also Like</h2>
+        <a href="#" class="view-all"
+          >View All <i class="fas fa-arrow-right"></i
+        ></a>
+      </div>
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="badge">-30%</span>
+            <img
+              src="https://images.unsplash.com/photo-1503602642458-232111445657?w=300&h=300&fit=crop"
+              alt="Stylish cafe chair"
+            />
+            <button class="wishlist-icon"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <span class="brand">Syltherine</span>
+            <h4>Stylish cafe chair</h4>
+            <div class="price">
+              <span class="current-price">Rp 2.500.000</span>
+              <span class="original-price">Rp 3.500.000</span>
+            </div>
+          </div>
+          <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=300&h=300&fit=crop"
+              alt="Leviosa cafe chair"
+            />
+            <button class="wishlist-icon"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <span class="brand">Leviosa</span>
+            <h4>Stylish cafe chair</h4>
+            <div class="price">
+              <span class="current-price">Rp 2.500.000</span>
+            </div>
+          </div>
+          <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="badge">-50%</span>
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea11b?w=300&h=300&fit=crop"
+              alt="Luxury big sofa"
+            />
+            <button class="wishlist-icon"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <span class="brand">Lolito</span>
+            <h4>Luxury big sofa</h4>
+            <div class="price">
+              <span class="current-price">Rp 7.000.000</span>
+              <span class="original-price">Rp 14.000.000</span>
+            </div>
+          </div>
+          <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="badge new-badge">New</span>
+            <img
+              src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=300&h=300&fit=crop"
+              alt="Outdoor bar table"
+            />
+            <button class="wishlist-icon"><i class="far fa-heart"></i></button>
+          </div>
+          <div class="product-info">
+            <span class="brand">Respira</span>
+            <h4>Outdoor bar table and stool</h4>
+            <div class="price">
+              <span class="current-price">Rp 500.000</span>
+            </div>
+          </div>
+          <button class="cart-btn"><i class="fas fa-shopping-cart"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES BAR ===== -->
+    <section class="features-bar">
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-award"></i>
+        </div>
+        <div class="feature-text">
+          <h4>High Quality</h4>
+          <p>crafted from top materials</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <div class="feature-text">
+          <h4>Warranty Protection</h4>
+          <p>Over 2 years</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-shipping-fast"></i>
+        </div>
+        <div class="feature-text">
+          <h4>Free Shipping</h4>
+          <p>Order over 150 $</p>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <div class="feature-text">
+          <h4>24 / 7 Support</h4>
+          <p>Dedicated support</p>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-white">
+      <div
+        style="
+          display: grid;
+          grid-template-columns: 3fr 2fr 2fr;
+          padding: 50px 80px 30px 80px;
+        "
+        class="gap-2 footer"
+      >
+        <div class="flex-col">
+          <h3>Funiro</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+            amet ipsum eum exercitationem libero asperiores, officiis
+          </p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr">
+          <div class="flex-col">
+            <h4>links</h4>
+            <a href="">Home </a>
+            <a href="">Shop</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+          </div>
+          <div class="flex-col">
+            <h4>Help</h4>
+            <a href="">Service </a>
+            <a href="">Privice police</a>
+            <a href="">Setting</a>
+          </div>
+        </div>
+        <div class="flex-col">
+          <h4>Message</h4>
+          <div>
+            <input
+              type="text"
+              placeholder="Enter Your Message"
+              class="bg-white p-10"
+            />
+            <button class="btn-1">SUBCRIBE</button>
+          </div>
+        </div>
+      </div>
+      <div style="padding: 30px 80px 30px 80px; border-top: 0.5px solid wheat">
+        <p>@2013Furniro All Right Porjecting</p>
+      </div>
+    </footer>
+    <script src="../dark-mode.js"></script>
+  </body>
+</html>

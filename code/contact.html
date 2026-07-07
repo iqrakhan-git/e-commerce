@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./global.css" />
+    <script src="./dark-mode.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      input {
+        height: 50px;
+        width: 500px;
+        padding: 10px;
+      }
+
+      label {
+        font-size: 22px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="spacebetween p-10" style="align-items: center">
+      <div class="flex">
+        <svg
+          fill="orange"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 640 640"
+          style="height: 22px"
+        >
+          <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+          <path
+            d="M118.7 97.4C132.2 93.3 146.8 98.5 154.6 110.3L320 358.3L485.4 110.3C493.2 98.6 507.8 93.3 521.3 97.4C534.8 101.5 544 113.9 544 128L544 512C544 529.7 529.7 544 512 544C494.3 544 480 529.7 480 512L480 233.7L346.6 433.8C340.7 442.7 330.7 448 320 448C309.3 448 299.3 442.7 293.4 433.8L160 233.7L160 512C160 529.7 145.7 544 128 544C110.3 544 96 529.7 96 512L96 128C96 113.9 105.2 101.5 118.7 97.4z"
+          /></svg
+        ><span>Furniro</span>
+      </div>
+      <nav class="flex gap-4 link">
+        <a href="../index.html">Home</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./shop.html">Shop</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <div class="flex gap-1 aling-center">
+        <i class="fa-solid fa-bars hambarger" style="color: rgb(0, 0, 0)">
+          <div class="ham-link">
+            <a href="../index.html">Home</a>
+            <a href="./blog.html">blog</a>
+            <a href="./shop.html">shop</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </i>
+        <a href="./icon code/signup.html">
+          <i class="fa-regular fa-user"></i>
+        </a>
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-heart"></i>
+        <a href="./icon code/cart.html">
+          <div style="position: relative">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-num">1</span>
+          </div>
+        </a>
+        <button
+          class="dark-toggle"
+          onclick="toggleDarkMode()"
+          title="Toggle Dark Mode"
+        >
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section
+        class="img"
+        style="
+          height: 60vh;
+          background-image: url(https://www.shutterstock.com/image-illustration/midcentury-modern-home-design-interior-260nw-2410006829.jpg);
+        "
+      >
+        <div class="center" style="background-color: #eaeae88a; height: 60vh">
+          <h1>Contact</h1>
+          <p>Home > contact</p>
+        </div>
+      </section>
+      <!-- Contact Section -->
+      <section class="contact-section center p80 gap-8">
+        <div class="contact-heading" style="text-align: center">
+          <h2>Get In Touch With Us</h2>
+          <p>
+            For More Information About Our Product & Services, Please Feel Free
+            To Drop Us An Email. <br />
+            Our Staff Always Be There To Help You Out. Do Not Hesitate!
+          </p>
+        </div>
+
+        <div class="contact-container grid-1 gap-8">
+          <!-- Left Side -->
+          <div class="contact-info flex-col">
+            <div class="info-box">
+              <h3>📍 Address</h3>
+              <p>
+                236 5th SE Avenue,<br />
+                New York NY10000, <br />
+                United States
+              </p>
+            </div>
+
+            <div class="info-box">
+              <h3>📞 Phone</h3>
+              <p>Mobile: +(84) 546-6789</p>
+              <p>Hotline: +(84) 456-6789</p>
+            </div>
+
+            <div class="info-box">
+              <h3>🕒 Working Time</h3>
+              <p>Monday-Friday: 9:00 - 22:00</p>
+              <p>Saturday-Sunday: 9:00 - 21:00</p>
+            </div>
+          </div>
+
+          <!-- Right Side Form -->
+          <div class="contact-form">
+            <form class="flex-col">
+              <label>Your Name</label>
+              <input type="text" placeholder="Abc" id="name" />
+
+              <label>Email Address</label>
+              <input type="email" placeholder="abc@def.com" id="email" />
+
+              <label>Subject</label>
+              <input type="text" placeholder="This is optional" id="subject" />
+
+              <label>Message</label>
+              <textarea
+                rows="5"
+                placeholder="Hi! I'd like to ask about"
+                id="message"
+              ></textarea>
+
+              <button type="submit" class="btn-1 pointer" id="contactBtn">
+                Submit
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="bg-white">
+      <div
+        style="
+          display: grid;
+          grid-template-columns: 3fr 2fr 2fr;
+          padding: 50px 80px 30px 80px;
+        "
+        class="gap-2 footer"
+      >
+        <div class="flex-col">
+          <h3>Funiro</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+            amet ipsum eum exercitationem libero asperiores, officiis
+          </p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr">
+          <div class="flex-col">
+            <h4>links</h4>
+            <a href="">Home </a>
+            <a href="">Shop</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+          </div>
+          <div class="flex-col">
+            <h4>Help</h4>
+            <a href="">Service </a>
+            <a href="">Privice police</a>
+            <a href="">Setting</a>
+          </div>
+        </div>
+        <div class="flex-col">
+          <h4>Message</h4>
+          <div>
+            <input
+              type="text"
+              placeholder="Enter Your Message"
+              class="bg-white p-10"
+            />
+            <button class="btn-1">SUBCRIBE</button>
+          </div>
+        </div>
+      </div>
+      <div style="padding: 30px 80px 30px 80px; border-top: 0.5px solid wheat">
+        <p>@2013Furniro All Right Porjecting</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+      emailjs.init({
+        publicKey: "dSYy9DiO_x11G3tvr",
+      });
+    </script>
+    <script src="./contact.js"></script>
+  </body>
+</html>

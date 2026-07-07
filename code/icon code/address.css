@@ -1,0 +1,371 @@
+:root {
+  --white: #fff3e0;
+  --primary: #b8860b;
+  --primary-light: #f5f0e6;
+  --primary-bg: #fefcf7;
+  --text-dark: #1a1a1a;
+  --text-medium: #4a4a4a;
+  --text-light: #888;
+  --hover-light: #88888873;
+  --border: #e8e8e8;
+  --green: #4caf50;
+  --green-bg: #e8f5e9;
+  --orange: #f5a623;
+  --orange-bg: #fff8e1;
+  --blue: #2196f3;
+  --blue-bg: #e3f2fd;
+  --pink: #f8e8e8;
+  --light-green: #e8f5e9;
+  --purple-bg: #f3e5f5;
+  --danger: #e74c3c;
+  --danger-light: #fdeaea;
+  --card-bg: #ffffff;
+}
+
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--primary-bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+  padding: 40px 60px;
+}
+
+/* ===== ACCOUNT SECTION ===== */
+.account-section {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+}
+
+/* ===== SECTION HEADER ===== */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.breadcrumb a {
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+  color: var(--primary);
+}
+
+.breadcrumb i {
+  font-size: 10px;
+  color: var(--text-light);
+}
+
+.breadcrumb .active {
+  color: var(--primary);
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.btn-primary:hover {
+  background: #9a7209;
+  transform: translateY(-1px);
+}
+
+.btn-primary i {
+  font-size: 12px;
+}
+
+.btn-action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-medium);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.btn-action:hover {
+  color: var(--primary);
+}
+
+.btn-action i {
+  font-size: 12px;
+}
+
+.btn-danger {
+  color: var(--danger);
+}
+
+.btn-danger:hover {
+  color: #c0392b;
+}
+
+/* ===== CARDS GRID ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* ===== ADDRESS CARD ===== */
+.address-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.address-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-size: 18px;
+}
+
+.title-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.badge-default {
+  padding: 4px 12px;
+  background: var(--orange-bg);
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-body {
+  margin-bottom: 20px;
+}
+
+.card-body .name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.address-line {
+  font-size: 14px;
+  color: var(--text-medium);
+  margin-bottom: 4px;
+}
+
+.phone {
+  font-size: 14px;
+  color: var(--text-medium);
+  margin-top: 10px;
+}
+
+.card-footer {
+  display: flex;
+  gap: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* ===== PAYMENT CARD ===== */
+.payment-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+
+.payment-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.card-header-payment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.card-logo {
+  display: flex;
+  align-items: center;
+}
+
+.visa-text {
+  font-size: 22px;
+  font-weight: 800;
+  font-style: italic;
+  color: #1a1f71;
+  letter-spacing: -1px;
+}
+
+.mastercard-logo {
+  position: relative;
+  width: 50px;
+  height: 30px;
+}
+
+.circle-red {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: #eb001b;
+  border-radius: 50%;
+  left: 0;
+  opacity: 0.9;
+}
+
+.circle-orange {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: #f79e1b;
+  border-radius: 50%;
+  right: 0;
+  opacity: 0.9;
+}
+
+.amex-text {
+  font-size: 10px;
+  font-weight: 800;
+  color: #006fcf;
+  line-height: 1.2;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.card-body-payment {
+  margin-bottom: 24px;
+}
+
+.card-number {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  font-family: "Courier New", monospace;
+}
+
+.card-holder {
+  font-size: 14px;
+  color: var(--text-medium);
+  margin-bottom: 6px;
+}
+
+.card-expiry {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

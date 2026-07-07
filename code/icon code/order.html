@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Orders - Furniro</title>
+    <link rel="stylesheet" href="setting.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ===== MY ORDERS SECTION ===== -->
+    <section class="account-section">
+      <div class="section-header">
+        <div class="header-left">
+          <nav class="breadcrumb">
+            <a href="#">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="./admin.html" class="pointer">My Account</a>
+            <i class="fas fa-chevron-right"></i>
+            <span class="active">My Orders</span>
+          </nav>
+          <h1>My Orders</h1>
+          <p class="subtitle">Track, manage and view detail of your orders.</p>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab-btn active">All Orders</button>
+        <button class="tab-btn">Processing</button>
+        <button class="tab-btn">Shipped</button>
+        <button class="tab-btn">Delivered</button>
+        <button class="tab-btn">Cancelled</button>
+        <button class="tab-btn">Returned</button>
+      </div>
+
+      <!-- Orders Table -->
+      <div class="orders-table-wrapper">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Items</th>
+              <th>Payment</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Order 1 -->
+            <tr>
+              <td>
+                <div class="order-product">
+                  <div class="product-img">
+                    <img
+                      src="https://images.unsplash.com/photo-1503602642458-232111445657?w=80&h=80&fit=crop"
+                      alt="Cafe Chair"
+                    />
+                  </div>
+                  <div class="order-id-info">
+                    <span class="order-id">#FN12345</span>
+                    <span class="order-date">May 12, 2024</span>
+                  </div>
+                </div>
+              </td>
+              <td class="td-date">May 12, 2024</td>
+              <td>
+                <div class="order-items">
+                  <span class="item-name">Syltherine Stylish Cafe Chair</span>
+                  <span class="item-price">Rp 5.000.000</span>
+                  <span class="item-qty">Qty: 2</span>
+                </div>
+              </td>
+              <td>
+                <div class="payment-info">
+                  <span class="payment-type">Credit Card</span>
+                  <div class="card-detail">
+                    <div class="mini-logo mastercard-mini">
+                      <div class="mc-red"></div>
+                      <div class="mc-orange"></div>
+                    </div>
+                    <span>**** 4589</span>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <span class="status-badge status-delivered">Delivered</span>
+              </td>
+              <td>
+                <div class="action-cell">
+                  <button class="btn-view">
+                    View Details <i class="fas fa-chevron-right"></i>
+                  </button>
+                  <button class="btn-more">
+                    <i class="fas fa-ellipsis-v"></i>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Order 2 -->
+            <tr>
+              <td>
+                <div class="order-product">
+                  <div class="product-img">
+                    <img
+                      src="https://images.unsplash.com/photo-1555041469-a586c61ea11b?w=80&h=80&fit=crop"
+                      alt="Big Sofa"
+                    />
+                  </div>
+                  <div class="order-id-info">
+                    <span class="order-id">#FN12344</span>
+                    <span class="order-date">May 08, 2024</span>
+                  </div>
+                </div>
+              </td>
+              <td class="td-date">May 08, 2024</td>
+              <td>
+                <div class="order-items">
+                  <span class="item-name">Lolito Luxury Big Sofa</span>
+                  <span class="item-price">Rp 7.000.000</span>
+                  <span class="item-qty">Qty: 1</span>
+                </div>
+              </td>
+              <td>
+                <div class="payment-info">
+                  <span class="payment-type">Bank Transfer</span>
+                </div>
+              </td>
+              <td><span class="status-badge status-shipped">Shipped</span></td>
+              <td>
+                <div class="action-cell">
+                  <button class="btn-view">
+                    View Details <i class="fas fa-chevron-right"></i>
+                  </button>
+                  <button class="btn-more">
+                    <i class="fas fa-ellipsis-v"></i>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Order 3 -->
+            <tr>
+              <td>
+                <div class="order-product">
+                  <div class="product-img">
+                    <img
+                      src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=80&h=80&fit=crop"
+                      alt="Bar Table"
+                    />
+                  </div>
+                  <div class="order-id-info">
+                    <span class="order-id">#FN12343</span>
+                    <span class="order-date">Apr 30, 2024</span>
+                  </div>
+                </div>
+              </td>
+              <td class="td-date">Apr 30, 2024</td>
+              <td>
+                <div class="order-items">
+                  <span class="item-name">Respira Outdoor Bar Table</span>
+                  <span class="item-price">Rp 500.000</span>
+                  <span class="item-qty">Qty: 1</span>
+                </div>
+              </td>
+              <td>
+                <div class="payment-info">
+                  <span class="payment-type">Cash on Delivery</span>
+                </div>
+              </td>
+              <td>
+                <span class="status-badge status-processing">Processing</span>
+              </td>
+              <td>
+                <div class="action-cell">
+                  <button class="btn-view">
+                    View Details <i class="fas fa-chevron-right"></i>
+                  </button>
+                  <button class="btn-more">
+                    <i class="fas fa-ellipsis-v"></i>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Order 4 -->
+            <tr>
+              <td>
+                <div class="order-product">
+                  <div class="product-img">
+                    <img
+                      src="https://images.unsplash.com/photo-1555041469-a586c61ea11b?w=80&h=80&fit=crop"
+                      alt="Sideboard"
+                    />
+                  </div>
+                  <div class="order-id-info">
+                    <span class="order-id">#FN12342</span>
+                    <span class="order-date">Apr 25, 2024</span>
+                  </div>
+                </div>
+              </td>
+              <td class="td-date">Apr 25, 2024</td>
+              <td>
+                <div class="order-items">
+                  <span class="item-name">Malmö Wooden Sideboard</span>
+                  <span class="item-price">Rp 3.200.000</span>
+                  <span class="item-qty">Qty: 1</span>
+                </div>
+              </td>
+              <td>
+                <div class="payment-info">
+                  <span class="payment-type">Credit Card</span>
+                  <div class="card-detail">
+                    <span class="visa-mini">VISA</span>
+                    <span>**** 1284</span>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <span class="status-badge status-delivered">Delivered</span>
+              </td>
+              <td>
+                <div class="action-cell">
+                  <button class="btn-view">
+                    View Details <i class="fas fa-chevron-right"></i>
+                  </button>
+                  <button class="btn-more">
+                    <i class="fas fa-ellipsis-v"></i>
+                  </button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <script src="../dark-mode.js"></script>
+  </body>
+</html>

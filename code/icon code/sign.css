@@ -1,0 +1,68 @@
+.left-side {
+  background-image: url(../../asseds/sign.avif);
+  display: flex;
+  justify-content: center;
+  padding: 80px;
+}
+.left-side > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+.sign {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.sign-item{
+  display: flex;
+  flex-direction: column;
+  width: stretch
+}
+.input-text {
+  height: 40px;
+  font-size: 20px;
+  padding-left: 30px;
+}
+#submit-btn {
+  height: 40px;
+  background-color: black;
+  color: aliceblue;
+}
+label {
+  font-size: 20px;
+  font-weight: 550;
+}
+.right-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 20px 60px;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+.btn-option {
+  padding: 14px 70px;
+  font-size: 20px;
+  border: 1px solid rgba(178, 171, 171, 0.728);
+  background-color: white;
+}
+.error::placeholder {
+  color: rgb(186, 8, 8);
+  
+}
+.error {
+  border: 1px solid rgb(186, 8, 8);
+}
+.invalid{
+  color: rgb(186, 8, 8);
+  font-size: 14px;
+  visibility: hidden;
+}
+
+.visible{
+  visibility: visible;
+}

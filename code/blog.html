@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - Furniro</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./global.css" />
+    <script src="dark-mode.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      .blog-section {
+        padding-right: 40px;
+        display: grid;
+        grid-template-columns: 3fr 1.5fr;
+      }
+
+      .sidebar .search-box {
+        position: relative;
+      }
+
+      .search-box .fa-magnifying-glass {
+        position: absolute;
+        right: 15px;
+        bottom: 15px;
+      }
+
+      .search-box input {
+        border-bottom: 1px solid #c5c2bc;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+        width: 250px;
+      }
+
+      @media (max-width: 1024px) {
+        .blog-card img {
+          width: 600px;
+          height: 400px;
+        }
+
+        .recent-posts img {
+          width: 100px;
+          height: 80px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .blog-section {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .blog-card img {
+          width: 380px;
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="spacebetween p-10" style="align-items: center">
+      <div class="flex">
+        <svg
+          fill="orange"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 640 640"
+          style="height: 22px"
+        >
+          <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+          <path
+            d="M118.7 97.4C132.2 93.3 146.8 98.5 154.6 110.3L320 358.3L485.4 110.3C493.2 98.6 507.8 93.3 521.3 97.4C534.8 101.5 544 113.9 544 128L544 512C544 529.7 529.7 544 512 544C494.3 544 480 529.7 480 512L480 233.7L346.6 433.8C340.7 442.7 330.7 448 320 448C309.3 448 299.3 442.7 293.4 433.8L160 233.7L160 512C160 529.7 145.7 544 128 544C110.3 544 96 529.7 96 512L96 128C96 113.9 105.2 101.5 118.7 97.4z"
+          /></svg
+        ><span>Furniro</span>
+      </div>
+      <nav class="flex gap-4 link">
+        <a href="../index.html">Home</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./shop.html">Shop</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+      <div class="flex gap-1 aling-center">
+        <i class="fa-solid fa-bars hambarger" style="color: rgb(0, 0, 0)">
+          <div class="ham-link">
+            <a href="../index.html">Home</a>
+            <a href="./blog.html">blog</a>
+            <a href="./shop.html">Shop</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </i>
+        <a href="./code/icon code/signup.html">
+          <i class="fa-regular fa-user"></i>
+        </a>
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-regular fa-heart"></i>
+        <a href="./icon code/cart.html">
+          <div style="position: relative">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-num">1</span>
+          </div>
+        </a>
+        <button
+          class="dark-toggle"
+          onclick="toggleDarkMode()"
+          title="Toggle Dark Mode"
+        >
+          <i class="fas fa-moon moon-icon"></i>
+          <i class="fas fa-sun sun-icon"></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <!-- Hero -->
+      <section
+        class="img"
+        style="
+          height: 60vh;
+          background-image: url(https://www.shutterstock.com/image-illustration/midcentury-modern-home-design-interior-260nw-2410006829.jpg);
+        "
+      >
+        <div class="center" style="background-color: #eaeae88a; height: 60vh">
+          <h1>Blog</h1>
+          <p>Home > Blog</p>
+        </div>
+      </section>
+      <!-- Blog Section -->
+      <section class="blog-section p80 gap-4">
+        <!-- Left Side -->
+        <div class="blog-container flex-col">
+          <!-- Blog Card -->
+          <article class="blog-card flex-col blog-img">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh711DLUWZ_ZyhGndGCrPq4wtYx7KwQvm7iaC8lXMGHw&s=10"
+              alt="Blog Image"
+              class="radius-1"
+            />
+
+            <div class="blog-info flex gap-1">
+              <span><i class="fa-solid fa-user"></i> Admin</span>
+              <span><i class="fa-solid fa-calendar"></i> 14 Oct 2022</span>
+              <span><i class="fa-solid fa-tag"></i>Wood</span>
+            </div>
+
+            <h2>Going all-in with millennial design</h2>
+
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nemo
+              amet numquam qui quos non sequi deleniti veniam dolore, esse illo
+              perspiciatis doloribus temporibus voluptatum fugiat, molestias at
+              eos modi. Quod.
+            </p>
+
+            <a href="#">Read More</a>
+          </article>
+
+          <!-- Blog Card -->
+          <article class="blog-card flex-col blog-img">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf_eaYD91lfysjsiMaY-DvtKLj9T0G9kAllQ&s"
+              alt="Blog Image"
+              class="radius-1"
+              height="414px"
+              width="738px"
+            />
+
+            <div class="blog-info flex gap-1">
+              <span><i class="fa-solid fa-user"></i> Admin</span>
+              <span><i class="fa-solid fa-calendar"></i> 14 Oct 2022</span>
+              <span><i class="fa-solid fa-tag"></i>Wood</span>
+            </div>
+
+            <h2>Exploring new ways of decorating</h2>
+
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam
+              alias blanditiis facilis expedita necessitatibus placeat excepturi
+              fugit maxime incidunt hic recusandae quo, vero veritatis nemo
+              nobis ex eos illo delectus!
+            </p>
+
+            <a href="#">Read More</a>
+          </article>
+
+          <!-- Blog Card -->
+          <article class="blog-card flex-col blog-img">
+            <img
+              src="https://images.pexels.com/photos/796603/pexels-photo-796603.jpeg"
+              width="738px"
+              height="414px"
+              alt="Blog Image"
+              class="radius-1"
+            />
+
+            <div class="blog-info flex gap-1">
+              <span><i class="fa-solid fa-user"></i> Admin</span>
+              <span><i class="fa-solid fa-calendar"></i> 14 Oct 2022</span>
+              <span><i class="fa-solid fa-tag"></i>Wood</span>
+            </div>
+
+            <h2>Handmade pieces that took time to make</h2>
+
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptatibus pariatur molestiae exercitationem.
+            </p>
+
+            <a href="#">Read More</a>
+          </article>
+
+          <!-- Pagination -->
+          <div class="pagination">
+            <button class="p-10">1</button>
+            <button class="p-10">2</button>
+            <button class="p-10">3</button>
+            <button class="p-10">Next</button>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar p-20 flex-col">
+          <div class="search-box flex">
+            <input type="text" class="radius-1 p-10" />
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+          <div class="categories flex-col">
+            <h3>Categories</h3>
+
+            <ul class="list-none flex-col">
+              <li>Crafts <span>2</span></li>
+              <li>Design <span>8</span></li>
+              <li>Handmade <span>7</span></li>
+              <li>Interior <span>1</span></li>
+              <li>Wood <span>6</span></li>
+            </ul>
+          </div>
+
+          <div class="recent-posts flex-col">
+            <h3>Recent Posts</h3>
+            <div class="post flex gap-1">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVGKjYgEv5xm8fur7mdTkbQSQF0kQL3sTMaw&s"
+                width="100px"
+                alt=""
+                class="radius-1"
+              />
+              <div>
+                <h4>Going all-in with millennial design</h4>
+                <p>03 Aug 2022</p>
+              </div>
+            </div>
+            <div class="post flex gap-1">
+              <img
+                src="https://anchanto.com/wp-content/uploads/2024/11/e-commerce-product-image-best-practices-by-anchanto.jpg"
+                width="100px"
+                alt=""
+                class="radius-1"
+              />
+              <div>
+                <h4>Exploring new ways</h4>
+                <p>03 Aug 2022</p>
+              </div>
+            </div>
+            <div class="post flex gap-1">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif7u2tGj6JUZ-3pq1UMUNZNfo1zB14_x0mA&s"
+                width="100px"
+                alt=""
+                class="radius-1"
+              />
+              <div>
+                <h4>Exploring new ways</h4>
+                <p>03 Aug 2022</p>
+              </div>
+            </div>
+            <div class="post flex gap-1">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQFIqX_z5n7HDm73qQkrQDZYiiwXPTAErclA&s"
+                width="100px"
+                alt=""
+                class="radius-1"
+              />
+              <div>
+                <h4>Exploring new ways</h4>
+                <p>03 Aug 2022</p>
+              </div>
+            </div>
+            <div class="post flex gap-1">
+              <img
+                src="https://5.imimg.com/data5/ANDROID/Default/2023/7/326598386/TM/JD/NK/189033354/product-jpeg-500x500.jpg"
+                width="100px"
+                alt=""
+                class="radius-1"
+              />
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                "
+              >
+                <h4>Handmade pieces</h4>
+                <p>03 Aug 2022</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Features -->
+      <section
+        class="features p80 grid-3 gap-4 bg-white"
+        style="border: 1px solid gray; margin-bottom: 20px"
+      >
+        <div class="flex aling-center gap-1">
+          <i class="fa-solid fa-trophy" style="font-size: 50px"></i>
+          <div class="feature">
+            <h3>High Quality</h3>
+            <p>Crafted from top materials</p>
+          </div>
+        </div>
+
+        <div class="flex aling-center gap-1">
+          <i class="fa-regular fa-circle-check" style="font-size: 50px"></i>
+          <div class="feature">
+            <h3>Warranty Protection</h3>
+            <p>Over 2 years</p>
+          </div>
+        </div>
+
+        <div class="flex aling-center gap-1">
+          <i
+            class="fa-solid fa-cart-flatbed-suitcase"
+            style="font-size: 50px"
+          ></i>
+          <div class="feature">
+            <h3>Free Shipping</h3>
+            <p>Order over 150$</p>
+          </div>
+        </div>
+
+        <div class="flex aling-center gap-1">
+          <svg
+            width="66px"
+            height="66px"
+            viewBox="-6.4 -6.4 76.80 76.80"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="#000000"
+            stroke="#000000"
+          >
+            <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+            <g
+              id="SVGRepo_tracerCarrier"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke="#CCCCCC"
+              stroke-width="0.128"
+            ></g>
+            <g id="SVGRepo_iconCarrier">
+              <g fill="none" fill-rule="evenodd">
+                <rect
+                  width="32"
+                  height="33"
+                  x="16.875"
+                  y="17"
+                  fill="#1a1919"
+                ></rect>
+                <path
+                  fill="#1a1919"
+                  d="M9,49.9206814 C9,47.707202 10.7750001,45.6994337 12.9692715,45.4356406 L32.875,43.0425936 L52.7807285,45.4356406 C54.9728966,45.6991808 56.75,47.7006188 56.75,49.9206814 L56.75,62.0425936 L9,62.0425936 L9,49.9206814 Z"
+                ></path>
+                <path
+                  fill="#a19797"
+                  d="M26.6704545,41.4906185 C21.7663848,38.0068513 18.375,30.9212508 18.375,25.1331692 C18.375,17.1250403 24.8668711,10.6331692 32.875,10.6331692 C40.8831289,10.6331692 47.375,17.1250403 47.375,25.1331692 C47.375,30.9212508 43.9836152,38.0068513 39.0795455,41.4906185 L39.0795455,48.9058965 C39.0795455,48.9058965 34.8734611,50.8154815 32.875,50.8154815 C30.8765389,50.8154815 26.6704545,48.9058965 26.6704545,48.9058965 L26.6704545,41.4906185 Z"
+                ></path>
+                <circle cx="19.875" cy="28" r="3" fill="#a19797"></circle>
+                <circle cx="45.875" cy="28" r="3" fill="#a19797"></circle>
+                <path
+                  stroke="#a19797"
+                  stroke-linecap="round"
+                  stroke-width="1.3439999999999999"
+                  d="M16,27 L16,11.9911656 L16,11.9911656 C16,8.13005145 18.5416212,5 21.6716936,5 L44.3283064,5 C47.4606963,5 50,8.12869969 50,11.9911656 L50,27"
+                ></path>
+                <path
+                  stroke="#948f8f"
+                  stroke-linecap="round"
+                  stroke-width="1.3439999999999999"
+                  d="M39,45 L39,45 C48.9411255,45 57,36.9411255 57,27"
+                ></path>
+                <rect
+                  width="9"
+                  height="2"
+                  x="30"
+                  y="44"
+                  stroke="#343232"
+                  stroke-width="1.3439999999999999"
+                  rx="1"
+                ></rect>
+                <rect
+                  width="1"
+                  height="5"
+                  x="56"
+                  y="23"
+                  stroke="#a19797"
+                  stroke-width="1.3439999999999999"
+                ></rect>
+                <path
+                  fill="#1a1919"
+                  d="M16.875,14.5 C16.875,10.9101491 19.7854073,8 23.3699533,8 L42.3800467,8 C45.9671104,8 48.875,10.9174538 48.875,14.5 L48.875,21 L32.875,15.079188 L16.875,21 L16.875,14.5 Z"
+                ></path>
+                <rect
+                  width="8"
+                  height="17"
+                  x="47"
+                  y="17"
+                  fill="#343232"
+                  rx="2"
+                ></rect>
+                <rect
+                  width="8"
+                  height="17"
+                  x="11"
+                  y="17"
+                  fill="#343232"
+                  rx="2"
+                ></rect>
+              </g>
+            </g>
+          </svg>
+          <div class="feature">
+            <h3>7/24 support</h3>
+            <p>Dad locate support</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- foooter -->
+    <footer class="bg-white">
+      <div
+        style="
+          display: grid;
+          grid-template-columns: 3fr 2fr 2fr;
+          padding: 50px 80px 30px 80px;
+        "
+        class="gap-2 footer"
+      >
+        <div class="flex-col">
+          <h3>Funiro</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+            amet ipsum eum exercitationem libero asperiores, officiis
+          </p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr">
+          <div class="flex-col">
+            <h4>links</h4>
+            <a href="">Home </a>
+            <a href="">Shop</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+          </div>
+          <div class="flex-col">
+            <h4>Help</h4>
+            <a href="">Service </a>
+            <a href="">Privice police</a>
+            <a href="">Setting</a>
+          </div>
+        </div>
+        <div class="flex-col">
+          <h4>Message</h4>
+          <div>
+            <input
+              type="text"
+              placeholder="Enter Your Message"
+              class="bg-white p-10"
+            />
+            <button class="btn-1">SUBCRIBE</button>
+          </div>
+        </div>
+      </div>
+      <div style="padding: 30px 80px 30px 80px; border-top: 0.5px solid wheat">
+        <p>@2013Furniro All Right Porjecting</p>
+      </div>
+    </footer>
+  </body>
+</html>

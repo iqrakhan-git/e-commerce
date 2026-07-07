@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../global.css" />
+    <style>
+      .cart-img {
+        width: 150px;
+      }
+      @media (max-width: 1024px) {
+        .cart-img {
+          width: 100px;
+        }
+      }
+      .wishlist-item {
+        display: flex;
+        gap: 20px;
+        background: var(--white);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      }
+
+      .item-image {
+        position: relative;
+        width: 200px;
+        height: 200px;
+        flex-shrink: 0;
+        border-radius: 10px;
+        overflow: hidden;
+        background: var(--primary-light);
+      }
+
+      .item-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .badge {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: #e74c3c;
+        color: var(--white);
+        padding: 4px 10px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+        z-index: 2;
+      }
+
+      .new-badge {
+        background: var(--green);
+      }
+
+      .item-details {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .item-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+
+      .item-info {
+        flex: 1;
+      }
+
+      .brand {
+        color: var(--primary);
+        font-size: 13px;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .item-info h3 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 4px 0 8px;
+        color: var(--text-dark);
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .stars {
+        color: var(--orange);
+        font-size: 13px;
+      }
+
+      .rating-text {
+        font-size: 13px;
+        color: var(--text-light);
+      }
+
+      .price {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+
+      .current-price {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text-dark);
+      }
+
+      .original-price {
+        font-size: 14px;
+        color: var(--text-light);
+        text-decoration: line-through;
+      }
+
+      .stock {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      .stock i {
+        font-size: 8px;
+      }
+
+      .in-stock {
+        color: var(--green);
+      }
+
+      .in-stock i {
+        color: var(--green);
+      }
+
+      .item-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .icon-btn {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        border: 1px solid var(--border);
+        background: var(--white);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+      }
+
+      .icon-btn:hover {
+        background: var(--hover-light);
+      }
+
+      .heart-btn {
+        color: #e74c3c;
+        border-color: #e74c3c;
+      }
+
+      .heart-btn.active {
+        background: #e74c3c;
+        color: var(--white);
+      }
+
+      .trash-btn {
+        color: var(--text-light);
+      }
+
+      .trash-btn:hover {
+        color: #e74c3c;
+        border-color: #e74c3c;
+      }
+
+      .item-bottom {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 15px;
+      }
+
+      .quantity {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .qty-btn {
+        width: 36px;
+        height: 36px;
+        border: none;
+        background: var(--white);
+        cursor: pointer;
+        font-size: 16px;
+        color: var(--text-light);
+        transition: background 0.2s;
+      }
+
+      .qty-btn:hover {
+        background: var(--primary-light);
+      }
+
+      .qty-value {
+        width: 40px;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <header
+      class="spacebetween aling-center"
+      style="
+        padding: 40px;
+        position: sticky;
+        top: 0px;
+        right: 0px;
+        left: 0px;
+        background-color: var(--primary-bg);
+        z-index: 100;
+      "
+    >
+      <h2>Your Cart (2)</h2>
+      <div class="p-10" style="border: 1px solid gray">
+        <a href="./admin.html"
+          ><i class="fa-solid fa-arrow-left"></i>
+          <span> Continue Shopping</span></a
+        >
+      </div>
+    </header>
+    <main style="display: grid; grid-template-columns: 3fr 1fr">
+      <aside class="p80" style="padding-right: 10px">
+        <section class="flex-col" style="align-items: stretch">
+          <div class="wishlist-item">
+            <div class="item-image">
+              <span class="badge">-30%</span>
+              <img
+                src="https://images.unsplash.com/photo-1503602642458-232111445657?w=300&amp;h=300&amp;fit=crop"
+                alt="Stylish cafe chair"
+              />
+            </div>
+            <div class="item-details">
+              <div class="item-top">
+                <div class="item-info">
+                  <span class="brand">Syltherine</span>
+                  <h3>Stylish cafe chair</h3>
+                  <div class="rating">
+                    <div class="stars">
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star"></i>
+                      <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="rating-text">4.8 (126)</span>
+                  </div>
+                  <div class="price">
+                    <span class="current-price">Rp 2.500.000</span>
+                    <span class="original-price">Rp 3.500.000</span>
+                  </div>
+                  <span class="stock in-stock"
+                    ><i class="fas fa-circle"></i> In Stock</span
+                  >
+                </div>
+                <div class="item-actions">
+                  <button class="icon-btn heart-btn">
+                    <i class="fas fa-heart"></i>
+                  </button>
+                  <button class="icon-btn trash-btn">
+                    <i class="fas fa-trash-alt"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="item-bottom">
+                <div class="quantity">
+                  <button class="qty-btn">-</button>
+                  <span class="qty-value">1</span>
+                  <button class="qty-btn">+</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex" style="margin-bottom: 20px">
+            <input
+              type="text"
+              style="border: 1px solid var(--green); width: 20vw"
+            />
+            <button class="btn-2">Apply</button>
+          </div>
+        </section>
+        <section>
+          <div
+            class="features p-20 spacebetween"
+            style="border: 1px solid var(--green); margin-bottom: 20px"
+          >
+            <div class="flex aling-center gap-1">
+              <i class="fa-solid fa-trophy" style="font-size: 50px"></i>
+              <div class="feature">
+                <h3>High Quality</h3>
+                <p>Crafted from top materials</p>
+              </div>
+            </div>
+
+            <div class="flex aling-center gap-1">
+              <i class="fa-regular fa-circle-check" style="font-size: 50px"></i>
+              <div class="feature">
+                <h3>Warranty Protection</h3>
+                <p>Over 2 years</p>
+              </div>
+            </div>
+
+            <div class="flex aling-center gap-1">
+              <i
+                class="fa-solid fa-cart-flatbed-suitcase"
+                style="font-size: 50px"
+              ></i>
+              <div class="feature">
+                <h3>Free Shipping</h3>
+                <p>Order over 150$</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </aside>
+      <aside
+        class="p80"
+        style="
+          position: sticky;
+          top: 0px;
+          align-self: flex-start;
+          padding-left: 20px;
+        "
+      >
+        <div style="border: 1px solid #eaeae8f3" class="p-20">
+          <div class="p-20" style="border-bottom: 1px solid #eaeae8f3">
+            <h3 class="pb-2">Order Summary</h3>
+            <div class="spacebetween pb-2">
+              <h4>Subtotal</h4>
+              <h4>34,300,0000</h4>
+            </div>
+            <div class="spacebetween">
+              <h4>Shopping</h4>
+              <h4>Free</h4>
+            </div>
+          </div>
+          <div class="p-20">
+            <div class="spacebetween pb-2">
+              <h4>Total</h4>
+              <h4>Rp 3.296.000</h4>
+            </div>
+            <button class="btn-1" style="margin-bottom: 40px">Checkout</button>
+            <div class="pb-2"><span>We accept</span></div>
+            <div class="flex gap-2">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/9/98/Visa_Inc._logo_%282005%E2%80%932014%29.svg"
+                height="15px"
+              />
+              <img src="../../asseds/mastercard.png" alt="" height="15px" />
+              <img src="../../asseds/amex.png" alt="" height="20px" />
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/PayPal.svg/1280px-PayPal.svg.png"
+                height="20px"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+    <footer class="bg-white">
+      <div
+        style="
+          display: grid;
+          grid-template-columns: 3fr 2fr 2fr;
+          padding: 50px 80px 30px 80px;
+        "
+        class="gap-2 footer"
+      >
+        <div class="flex-col">
+          <h3>Funiro</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+            amet ipsum eum exercitationem libero asperiores, officiis
+          </p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr">
+          <div class="flex-col">
+            <h4>links</h4>
+            <a href="">Home </a>
+            <a href="">Shop</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+          </div>
+          <div class="flex-col">
+            <h4>Help</h4>
+            <a href="">Service </a>
+            <a href="">Privice police</a>
+            <a href="">Setting</a>
+          </div>
+        </div>
+        <div class="flex-col">
+          <h4>Message</h4>
+          <div>
+            <input
+              type="text"
+              placeholder="Enter Your Message"
+              class="bg-white p-10"
+            />
+            <button class="btn-1">SUBCRIBE</button>
+          </div>
+        </div>
+      </div>
+      <div style="padding: 30px 80px 30px 80px; border-top: 0.5px solid wheat">
+        <p>@2013Furniro All Right Porjecting</p>
+      </div>
+    </footer>
+    <script>
+      let heartbtn = document.querySelector(".heart-btn");
+      heartbtn.addEventListener("click", (e) => {
+        heartbtn.classList.toggle("active");
+      });
+    </script>
+    <script src="../dark-mode.js"></script>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment - Furniro</title>
+    <link rel="stylesheet" href="../global.css" />
+    <link rel="stylesheet" href="address.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ===== PAYMENT METHODS SECTION ===== -->
+    <section class="account-section">
+      <div class="section-header">
+        <div class="header-left">
+          <nav class="breadcrumb">
+            <a href="#">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="./admin.html">My Account</a>
+            <i class="fas fa-chevron-right"></i>
+            <span class="active">Payment Methods</span>
+          </nav>
+          <h1>Payment Methods</h1>
+          <p class="subtitle">Manage your saved cards securely</p>
+        </div>
+        <button class="btn-primary">
+          <i class="fas fa-plus"></i> Add Card
+        </button>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Card 1 - VISA -->
+        <div class="payment-card">
+          <div class="card-header-payment">
+            <div class="card-logo visa-logo">
+              <span class="visa-text">VISA</span>
+            </div>
+            <span class="badge-default">Default Payment</span>
+          </div>
+          <div class="card-body-payment">
+            <p class="card-number">**** **** **** 4589</p>
+            <p class="card-holder">John Doe</p>
+            <p class="card-expiry">Exp: 08/29</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-action"><i class="fas fa-pen"></i> Edit</button>
+            <button class="btn-action btn-danger">
+              <i class="fas fa-trash-alt"></i> Remove
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 - Mastercard -->
+        <div class="payment-card">
+          <div class="card-header-payment">
+            <div class="card-logo mastercard-logo">
+              <div class="circle-red"></div>
+              <div class="circle-orange"></div>
+            </div>
+          </div>
+          <div class="card-body-payment">
+            <p class="card-number">**** **** **** 1284</p>
+            <p class="card-holder">John Doe</p>
+            <p class="card-expiry">Exp: 02/28</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-action"><i class="fas fa-pen"></i> Edit</button>
+            <button class="btn-action btn-danger">
+              <i class="fas fa-trash-alt"></i> Remove
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3 - American Express -->
+        <div class="payment-card">
+          <div class="card-header-payment">
+            <div class="card-logo amex-logo">
+              <span class="amex-text">AMERICAN<br />EXPRESS</span>
+            </div>
+          </div>
+          <div class="card-body-payment">
+            <p class="card-number">**** ******* ** 7890</p>
+            <p class="card-holder">John Doe</p>
+            <p class="card-expiry">Exp: 11/27</p>
+          </div>
+          <div class="card-footer">
+            <button class="btn-action"><i class="fas fa-pen"></i> Edit</button>
+            <button class="btn-action btn-danger">
+              <i class="fas fa-trash-alt"></i> Remove
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="../dark-mode.js"></script>
+  </body>
+</html>
