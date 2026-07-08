@@ -48,7 +48,7 @@ header {
 .icon {
   padding: 18px 16px;
   border-radius: 50%;
-  background-color: #ebf3f6;
+  background-color: var(--text-medium);
 }
 .img {
   background-size: cover;

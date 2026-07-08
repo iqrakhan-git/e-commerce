@@ -12,7 +12,6 @@ const maxThumbOffset = (totalSlides - visibleThumbs) * thumbTotalWidth;
 
 const imageUrls = [
   "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=400&fit=crop",
-  "https://images.unsplash.com/photo-1555041469-a586c61ea11b?w=300&h=400&fit=crop",
   "https://images.unsplash.com/photo-1503602642458-232111445657?w=300&h=400&fit=crop",
   "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=300&h=400&fit=crop",
   "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=300&h=400&fit=crop",
